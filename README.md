@@ -41,3 +41,4 @@ If the Nexus Repository deployment will contain more than one Docker repository,
 * A [Docker Subdomain Connector](https://help.sonatype.com/repomanager3/nexus-repository-administration/formats/docker-registry/docker-subdomain-connector) with external DNS to route traffic to each Docker subdomain
 
 This is a test commit.
+This is another test commit.
