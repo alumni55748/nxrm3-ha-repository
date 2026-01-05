@@ -39,3 +39,5 @@ HA requires the following:
 If the Nexus Repository deployment will contain more than one Docker repository,  you must use one of the following:
 * An external load balancer (e.g., NGINX) as a [reverse proxy](https://help.sonatype.com/display/NXRM3M/Docker+Repository+Reverse+Proxy+Strategies) instead of the provided ingress for Docker YAML 
 * A [Docker Subdomain Connector](https://help.sonatype.com/repomanager3/nexus-repository-administration/formats/docker-registry/docker-subdomain-connector) with external DNS to route traffic to each Docker subdomain
+
+This is a test commit.
